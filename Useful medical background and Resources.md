@@ -1,13 +1,18 @@
 ####Table of contents
 - What is glucose
-	- [Why is glucose important for the general population?](#why-is-glucose-important-for-the-general-population)- [What can high blood sugar cause?](#what-can-high-blood-glucose-cause)
+	- [Why is glucose important for the general population?](#why-is-glucose-important-for-the-general-population)
+	- [What can high blood sugar cause?](#what-can-high-blood-glucose-cause)
 - The truth about Sugar
 	- [Sugar is an addiction](#sugar-is-an-addiction)
-	
-- [Awesome Swift](#awesome-swift)
-	- [UI](#ui)
-	- [JSON/XML Manipulation](#jsonxml-manipulation)
-
+	- [A large number of people is addicted to industrial food](#a-large-number-of-people-is-addicted-to-industrial-food)
+	- [Sugar intake in Ages](#sugar-intake-in-ages)
+- Diabetes notions
+	- [How is diabetes currently diagnosed?](#how-is-diabetes-currently-diagnosed)
+- [Links and resources](#links-and-resources)
+	- [Interesting stories](#interesting-stories)
+	- [Talks and videos](#talks-and-videos)
+	- [Books](#books)
+	- [Great books and news feeds](#great-newsletters-and-news-feeds)
 
 #####This document helps us to:
 - learn more about our mission and why it’s important
@@ -89,6 +94,8 @@ http://drhyman.com/wp-content/uploads/2012/04/HowToGetWhatYouNeed.pdf
 Just as a reference, you will here find the current limitations outlined in the above analysis. Diabetes is a stigma that health insurances want to postpone as much as possible, therefore all that comes before - and the most fertile ground for prevention - is not included in current medical trends.
 http://www.diabetes.org/living-with-diabetes/treatment-and-care/blood-glucose-control/checking-your-blood-glucose.html
 http://www.diabetes.org/diabetes-basics/diagnosis/
+
+***
 
 #Links and Resources
 
