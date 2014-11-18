@@ -1,7 +1,20 @@
-This document helps us to:
+####Table of contents
+- What is glucose
+	- [Why is glucose important for the general population?](#why-is-glucose-important-for-the-general-population)- [What can high blood sugar cause?](#what-can-high-blood-glucose-cause)
+- The truth about Sugar
+	- [Sugar is an addiction](#sugar-is-an-addiction)
+	
+- [Awesome Swift](#awesome-swift)
+	- [UI](#ui)
+	- [JSON/XML Manipulation](#jsonxml-manipulation)
+
+
+#####This document helps us to:
 - learn more about our mission and why it’s important
 - how we can make a dent in this area
 - what our product should do
+
+***
 
 ##Why is glucose important for the general population?
 “Insulin resistance is the major cause of aging and death in the developed and most of the developing world” [The Blood Sugar Solution](http://www.amazon.com/The-Blood-Sugar-Solution-UltraHealthy/dp/031612737X)
@@ -21,6 +34,8 @@ http://recode.net/2014/03/08/the-quantified-computer-scientist-larry-smarr-on-th
 - Stroke
 - Kidney damage
 - Nerve damage
+
+***
 
 ##Sugar is an addiction
 
