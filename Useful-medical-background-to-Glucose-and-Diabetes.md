@@ -1,6 +1,3 @@
-Useful medical background
-=========================
-
 This document helps us to:
 - learn more about our mission and why it’s important
 - how we can make a dent in this area
