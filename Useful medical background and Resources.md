@@ -97,3 +97,10 @@ http://www.diabetes.org/diabetes-basics/diagnosis/
 
 ###Books
 - [Good calories, bad calories](http://www.amazon.com/Good-Calories-Bad-Controversial-Science/dp/1400033462) - Watch out for [a great review](http://www.amazon.com/review/RUV7CBB5A75CY)
+
+###Great newsletters and news feeds
+You should follow or signup to these groups to stay in the loop:
+- [FierceHealthIT](http://www.fiercehealthit.com/)
+- [MobiHealthNews](http://mobihealthnews.com/) - A really great newsletter and feed
+- [Rock Health news](http://rockhealth.com/resources/blog/)
+- [Digital Health linkedin group](https://www.linkedin.com/groups/Digital-Health-2181454?home=&gid=2181454&trk=anet_ug_hm) - Follow them to be ahead of time ;)
