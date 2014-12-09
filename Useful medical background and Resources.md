@@ -121,6 +121,7 @@ http://www.diabetes.org/diabetes-basics/diagnosis/
 - [Sugar: The Bitter Truth](https://www.youtube.com/watch?v=dBnniua6-oM) - By Robert Lustig
 - [Mark Hyman at TEDMED 2012](https://www.youtube.com/watch?v=8dYTa6xhHlM)
 - [Peter Attia: What if blaming the obese is blaming the victims?](https://www.youtube.com/watch?v=U3oI104STzs)
+- [Walgreens getting into the digital space](http://www.forbes.com/video/3927829333001)
 
 ###Books
 - [Good calories, bad calories](http://www.amazon.com/Good-Calories-Bad-Controversial-Science/dp/1400033462) - Watch out for [a great review](http://www.amazon.com/review/RUV7CBB5A75CY)
