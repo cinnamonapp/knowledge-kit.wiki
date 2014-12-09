@@ -111,6 +111,11 @@ http://www.diabetes.org/diabetes-basics/diagnosis/
 - [FDA API](https://open.fda.gov/index.html) - Look for Diabetes and glucose related data
 - [PSFK Future Of Health Report](http://www.slideshare.net/PSFK/psfk-future-of-health-report-33393202) - Just inspirational
 
+###Data visualisation
+- [Diabetic Charts - A year's worth of his health data](http://www.popsci.com/diabetic-charts-years-worth-his-health-data)
+- [A Year in Diabetes Data](http://databetic.com/?p=304)
+- [Databetes and Meal Memory](http://www.databetes.com)
+
 ###Talks and Videos
 - [Is the obesity crisis hiding a bigger problem?](http://www.ted.com/talks/peter_attia_what_if_we_re_wrong_about_diabetes) - great video!
 - [Sugar: The Bitter Truth](https://www.youtube.com/watch?v=dBnniua6-oM) - By Robert Lustig
