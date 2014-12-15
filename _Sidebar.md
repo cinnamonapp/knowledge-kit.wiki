@@ -6,6 +6,4 @@ __Table of contents__
  * [Links, resources and newsletters](./Useful-medical-background-and-Resources#links-and-resources)
 
 - [Cool companies and Investors](https://docs.google.com/a/linneapassaler.it/spreadsheets/d/1SCtg7dga20iHSf1UK7sC9vBlElTy1WIYsjdc6T2eokc/edit?usp=sharing)
-- Meetings
-
- * [15 Dec 2014](./Meetings)
+- [Meetings](./Meetings)
