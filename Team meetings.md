@@ -1,5 +1,21 @@
+#### Table of contents
+- [Our resources and documents](#our-resources-and-documents)
+- [Links and 3rd party resources](#links-and-3rd-party-resources)
+
+##### This document helps us to:
+- manage and share our material regarding our internal team meetings
+- maintain a history of our meetings to have a sense of what we've done and when
+
+***
+
+### 16 Dec 2014
+##### What came up
+- We need to define our design pillars. The first - really good - one is: Rapid data entry.
+- Early product. Currently - Cinnamon has been approached in a very input oriented way. The tips and behavioural changing part hasn't been considered much yet. The product - in its first version - could be filled with tips/suggestions that don't actually need too much data input from the user. We could require very little effort from the user by doing this.
+- The product will then get more and more helpful over time but start with no/little data needed from the user.
+
 ### 15 Dec 2014
-#### What came up in our meeting
+##### What came up
 - github 
 - read through material
 - go through thought process
