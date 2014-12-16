@@ -1,0 +1,15 @@
+## Users reference
+### Asha Brown
+She's a very nice woman, founder of the WeAreDiabetes foundation. 
+She's a diabetic type 1 person herself and she managed to build this foundation to help girls with eating disorders caused mainly by T1D.
+She's been super helpful since we met.
+
+## User feedbacks
+Users feedbacks from early iteration can be found here: 
+https://docs.google.com/a/pazienti.org/document/d/1FO5NyNNqwJ0ZZQH9b0EN9ZeBI4asQa1Rl3Rezvo2mOk/edit#heading=h.dy2r0zhhg11y
+
+### Person specific feedback
+We normally do a conversation with interesting users and 
+#### Asha Brown
+- Transcript (sort of): https://docs.google.com/a/pazienti.org/document/d/1FO5NyNNqwJ0ZZQH9b0EN9ZeBI4asQa1Rl3Rezvo2mOk/edit?usp=sharing
+- Recording: https://www.dropbox.com/s/nbltfho6jp3q97g/Asha%20Brown%20-%20Skype%20call%20recording.m4a?dl=0
