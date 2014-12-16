@@ -3,6 +3,7 @@
 - [Users reference](#users-reference)
   - [Asha Brown](#asha-brown) - Founder of WeAreDiabetes foundation. T1D
   - [Helena Farrel](#helena-farrell) - Founder of diabetesinsight.ie and diabetes advisor
+  - [Charles Mattocks](#charles-mattocks) - The Poor Chef and diabetes advocate
 - [User feedbacks](#user-feedbacks)
   - [Person specific feedback](#person-specific-feedback)
     - [Asha Brown](#asha-brown-1)
@@ -27,6 +28,9 @@ She's been super helpful since we met.
 
 ### Helena Farrell
 She's a nurse specialised in diabetes. She's an educator and has to do with T1D and T2D.
+
+### Charles Mattocks
+He's famous across diabetics because of a tv show called the Poor Chef. He's also a diabetes advocate and he's diabetes type 2 himself. He's not actually a super celebrity but I guess his marketing is better than his fame.
 
 ## User feedbacks
 Users feedbacks from early iteration can be found here: 
