@@ -27,7 +27,7 @@ She's a diabetic type 1 person herself and she managed to build this foundation 
 She's been super helpful since we met.
 
 ### Helena Farrell
-She's a nurse specialised in diabetes. She's an educator and has to do with T1D and T2D.
+She's a nurse specialised in diabetes. She's an educator and has to do with T1D and T2D people.
 
 ### Charles Mattocks
 He's famous across diabetics because of a tv show called the Poor Chef. He's also a diabetes advocate and he's diabetes type 2 himself. He's not actually a super celebrity but I guess his marketing is better than his fame.
