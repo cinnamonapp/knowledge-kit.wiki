@@ -1,1 +1,0 @@
-Cinnamon App - Knowledge Kit
