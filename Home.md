@@ -1,2 +1,5 @@
-A place where we store and share our knowledge about our product. 
-Start using the table of content in the sidebar, please.
+A place where we store and share our knowledge about our product.
+
+This kit is the foundation of what we know and discover about problem, solution and progress about what we are building together.
+
+Feel free to contribute. As of now we are still trying to figure out a good structure for these documents so - before contributing - let's talk.
