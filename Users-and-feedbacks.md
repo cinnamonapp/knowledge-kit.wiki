@@ -1,4 +1,5 @@
 #### Table of contents
+- [Target and groups](#target-and-groups)
 - [Users reference](#users-reference)
   - [Asha Brown](#asha-brown) - Founder of WeAreDiabetes foundation. T1D
 - [User feedbacks](#user-feedbacks)
@@ -13,6 +14,9 @@
 This document is a collection of written and recorded conversations we had with interesting users. They are of course very good contacts in terms of future feedbacks and product testing.
 
 ***
+
+## Target and groups
+- [Glucose tracking - Groups, users etc](https://docs.google.com/a/pazienti.org/spreadsheets/d/1A-lu8EYgcN30ZCmwYNZuE5GOhf7zoKszifYxh023Hjg/edit#gid=0) - Spreadsheet containing a big number of groups and associations we would like to have involved in what we're building.
 
 ## Users reference
 ### Asha Brown
