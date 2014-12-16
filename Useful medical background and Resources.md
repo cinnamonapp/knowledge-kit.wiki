@@ -125,6 +125,7 @@ http://www.diabetes.org/diabetes-basics/diagnosis/
 
 ###Books
 - [Good calories, bad calories](http://www.amazon.com/Good-Calories-Bad-Controversial-Science/dp/1400033462) - Watch out for [a great review](http://www.amazon.com/review/RUV7CBB5A75CY)
+- [The fat chance cookbook](http://www.amazon.com/The-Fat-Chance-Cookbook-Recipes-ebook/dp/B00DOPIXSO)
 
 ###Great newsletters and news feeds
 You should follow or signup to these groups to stay in the loop:
