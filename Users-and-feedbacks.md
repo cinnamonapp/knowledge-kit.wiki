@@ -20,9 +20,12 @@ This document is a collection of written and recorded conversations we had with 
 
 ## Users reference
 ### Asha Brown
-She's a very nice woman, founder of the WeAreDiabetes foundation. 
+She's very nice, founder of the WeAreDiabetes foundation. 
 She's a diabetic type 1 person herself and she managed to build this foundation to help girls with eating disorders caused mainly by T1D.
 She's been super helpful since we met.
+
+### Helena Farrell
+She's a nurse specialised in diabetes. She's an educator and has to do with T1D and T2D.
 
 ## User feedbacks
 Users feedbacks from early iteration can be found here: 
