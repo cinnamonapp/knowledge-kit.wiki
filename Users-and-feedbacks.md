@@ -2,7 +2,7 @@
 - [Target and groups](#target-and-groups)
 - [Users reference](#users-reference)
   - [Asha Brown](#asha-brown) - Founder of WeAreDiabetes foundation. T1D
-  - [Helena Farrel](#helena-farrel) - Founder of WeAreDiabetes foundation. T1D
+  - [Helena Farrel](#helena-farrel) - Founder of diabetesinsight.ie and diabetes advisor
 - [User feedbacks](#user-feedbacks)
   - [Person specific feedback](#person-specific-feedback)
     - [Asha Brown](#asha-brown-1)
