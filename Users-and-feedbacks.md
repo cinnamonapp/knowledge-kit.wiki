@@ -6,10 +6,10 @@ She's been super helpful since we met.
 
 ## User feedbacks
 Users feedbacks from early iteration can be found here: 
-https://docs.google.com/a/pazienti.org/document/d/1FO5NyNNqwJ0ZZQH9b0EN9ZeBI4asQa1Rl3Rezvo2mOk/edit#heading=h.dy2r0zhhg11y
+https://docs.google.com/a/pazienti.org/document/d/1FO5NyNNqwJ0ZZQH9b0EN9ZeBI4asQa1Rl3Rezvo2mOk/edit?usp=sharing
 
 ### Person specific feedback
 We normally do a conversation with interesting users and 
 #### Asha Brown
-- Transcript (sort of): https://docs.google.com/a/pazienti.org/document/d/1FO5NyNNqwJ0ZZQH9b0EN9ZeBI4asQa1Rl3Rezvo2mOk/edit?usp=sharing
+- Transcript (sort of): https://docs.google.com/a/pazienti.org/document/d/1q7QEjF-KxAY06TiGEKrYP1bCZj2BmCeDMbLm7pFYz0k/edit
 - Recording: https://www.dropbox.com/s/nbltfho6jp3q97g/Asha%20Brown%20-%20Skype%20call%20recording.m4a?dl=0
