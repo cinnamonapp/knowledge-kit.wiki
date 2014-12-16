@@ -1,3 +1,18 @@
+#### Table of contents
+- [Users reference](#users-reference)
+  - [Asha Brown](#asha-brown) - Founder of WeAreDiabetes foundation. T1D
+- [User feedbacks](#user-feedbacks)
+  - [Person specific feedback](#person-specific-feedback)
+    - [Asha Brown](#asha-brown-1)
+
+##### This document helps us to:
+- collect and share feedbacks we gathered from our users
+- know where our assumptions actually come from
+
+This document is a collection of written and recorded conversations we had with interesting users. They are of course very good contacts in terms of future feedbacks and product testing.
+
+***
+
 ## Users reference
 ### Asha Brown
 She's a very nice woman, founder of the WeAreDiabetes foundation. 
