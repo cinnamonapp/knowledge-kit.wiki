@@ -8,6 +8,7 @@
 ##### This document helps us to:
 - collect and share feedbacks we gathered from our users
 - know where our assumptions actually come from
+- identify and collect references of both groups and single users we can relate to and interact with
 
 This document is a collection of written and recorded conversations we had with interesting users. They are of course very good contacts in terms of future feedbacks and product testing.
 
