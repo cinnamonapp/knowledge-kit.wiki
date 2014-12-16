@@ -7,3 +7,4 @@ __Table of contents__
 
 - [Cool companies and Investors](https://docs.google.com/a/linneapassaler.it/spreadsheets/d/1SCtg7dga20iHSf1UK7sC9vBlElTy1WIYsjdc6T2eokc/edit?usp=sharing)
 - [Meetings](./Meetings)
+- [User and feedbacks](./Users-and-feedbacks)
