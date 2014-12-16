@@ -5,6 +5,6 @@ __Table of contents__
  * [Medical background](./Useful-medical-background-and-Resources)
  * [Links, resources and newsletters](./Useful-medical-background-and-Resources#links-and-resources)
 
-- [Cool companies and Investors](https://docs.google.com/a/linneapassaler.it/spreadsheets/d/1SCtg7dga20iHSf1UK7sC9vBlElTy1WIYsjdc6T2eokc/edit?usp=sharing)
-- [Meetings](./Meetings)
 - [User and feedbacks](./Users-and-feedbacks)
+- [Team meetings](./Meetings)
+- [Cool companies and Investors](https://docs.google.com/a/linneapassaler.it/spreadsheets/d/1SCtg7dga20iHSf1UK7sC9vBlElTy1WIYsjdc6T2eokc/edit?usp=sharing)
