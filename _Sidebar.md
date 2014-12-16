@@ -7,4 +7,4 @@ __Table of contents__
 
 - [Users and feedbacks](./Users-and-feedbacks)
 - [Team meetings](./Team-meetings)
-- [Cool companies and Investors](Money-and-investors)
+- [Cool companies and Investors](./Money-and-investors)
