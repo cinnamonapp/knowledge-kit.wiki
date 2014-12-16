@@ -1,5 +1,3 @@
-This document is an aggregate of both links/resources to better understand the investment world and actual stuff we have made on this topic.
-
 #### Table of contents
 - [Our resources and documents](#our-resources-and-documents)
 - [Links and 3rd party resources](#links-and-3rd-party-resources)
@@ -9,6 +7,7 @@ This document is an aggregate of both links/resources to better understand the i
 - be aware of the challenges that we are about to face during this money raising period
 - collect knowledge about money and investors
 
+This document is an aggregate of both links/resources to better understand the investment world and actual stuff we have made on this topic.
 ***
 
 ## Our resources and documents
