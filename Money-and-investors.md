@@ -1,8 +1,8 @@
 This document is an aggregate of both links/resources to better understand the investment world and actual stuff we have made on this topic.
 
 #### Table of contents
-- (Our resources and documents)[#our-resources-and-documents]
-- (Links and 3rd party resources)[#links-and-3rd-party-resources]
+- [Our resources and documents](#our-resources-and-documents)
+- [Links and 3rd party resources](#links-and-3rd-party-resources)
 
 ##### This document helps us to:
 - learn how people in this environment work
