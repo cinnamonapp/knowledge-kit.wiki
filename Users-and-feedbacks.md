@@ -35,7 +35,7 @@ He's famous across diabetics because of a tv show called the Poor Chef. He's als
 ### Alessandro Muraro
 He's a tech guy who has type 2 diabetes. He's Italian and a developer here in Milan. He's diabetes since 10 years or more now and he's almost thankful because this condition somehow could be his lifesaver in a way.
 
-## User feedbacks
+## User feedbacks
 Users feedbacks from early iteration can be found here: 
 https://docs.google.com/a/pazienti.org/document/d/1FO5NyNNqwJ0ZZQH9b0EN9ZeBI4asQa1Rl3Rezvo2mOk/edit?usp=sharing
 
