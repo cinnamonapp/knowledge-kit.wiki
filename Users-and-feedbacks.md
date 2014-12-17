@@ -4,9 +4,11 @@
   - [Asha Brown](#asha-brown) - Founder of WeAreDiabetes foundation. T1D
   - [Helena Farrel](#helena-farrell) - Founder of diabetesinsight.ie and diabetes advisor
   - [Charles Mattocks](#charles-mattocks) - The Poor Chef and diabetes advocate
+  - [Alessandro Muraro](#alessandro-muraro)
 - [User feedbacks](#user-feedbacks)
   - [Person specific feedback](#person-specific-feedback)
     - [Asha Brown](#asha-brown-1)
+    - [Alessandro Muraro](#alessandro-muraro-1)
 
 ##### This document helps us to:
 - collect and share feedbacks we gathered from our users
