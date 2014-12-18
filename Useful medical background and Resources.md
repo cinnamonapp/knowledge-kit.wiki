@@ -127,6 +127,12 @@ http://www.diabetes.org/diabetes-basics/diagnosis/
 ###Books
 - [Good calories, bad calories](http://www.amazon.com/Good-Calories-Bad-Controversial-Science/dp/1400033462) - Watch out for [a great review](http://www.amazon.com/review/RUV7CBB5A75CY)
 - [The fat chance cookbook](http://www.amazon.com/The-Fat-Chance-Cookbook-Recipes-ebook/dp/B00DOPIXSO)
+- [How to Lower Your Blood Sugar](http://www.phlaunt.com/diabetes/14045524.php)
+
+###Technology
+- [Bloodless glucose monitor device](http://www.groveinstruments.com/)
+- [Google X Lenses](http://en.wikipedia.org/wiki/Google_Contact_Lens)
+- [Google and Novartis - Lenses](http://www.wsj.com/articles/novatis-google-to-work-on-smart-contact-lenses-1405417127)
 
 ###Great newsletters and news feeds
 You should follow or signup to these groups to stay in the loop:
