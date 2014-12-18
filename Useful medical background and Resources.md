@@ -10,9 +10,12 @@
 	- [How is diabetes currently diagnosed?](#how-is-diabetes-currently-diagnosed)
 - [Links and resources](#links-and-resources)
 	- [Interesting stories](#interesting-stories)
-	- [Talks and videos](#talks-and-videos)
+	- [Apps related](#apps-related)
+	- [Data visualisation](#data-visualisation)
+	- [Talks and Videos](#talks-and-videos)
 	- [Books](#books)
-	- [Great books and news feeds](#great-newsletters-and-news-feeds)
+	- [Technology](#technology)
+	- [Great newsletters and news feeds](#great-newsletters-and-news-feeds)
 
 #####This document helps us to:
 - learn more about our mission and why it’s important
@@ -65,11 +68,11 @@ Liquid sugar calories are the most addictive “food” in the diet; they are th
 ###Sugar intake in Ages
 Let’s see how and why sugar intake in ages has increased so much.
 
-<table>
-<tr><td><b>Paleolithic man:</b></td> <td>22 teaspoons/year</td></tr>
-<tr><td><b>1800s man:</b></td> <td>10 pounds/year</td></tr>
-<tr><td><b>Today’s american man:</b></td> <td>150-180 pounds/year</td></tr>
-</table>
+| Age	                  | Quantity of sugar	  |
+|-------------------------|-----------------------|
+| Paleolithic man:        | 22 teaspoons/year     |
+| 1800s man:              | 10 pounds/year        |
+| Today’s american man:   | 150-180 pounds/year   |
 
 Most important cause: high fructose corn syrup, contained in industrial food and beverages. 
 
