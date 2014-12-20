@@ -114,6 +114,7 @@ http://www.diabetes.org/diabetes-basics/diagnosis/
 - [In-Depth: Burgeoning opportunities in health gaming](http://mobihealthnews.com/34303/in-depth-burgeoning-opportunities-in-health-gaming/)
 - [FDA API](https://open.fda.gov/index.html) - Look for Diabetes and glucose related data
 - [PSFK Future Of Health Report](http://www.slideshare.net/PSFK/psfk-future-of-health-report-33393202) - Just inspirational
+- [Digital Health Security from Mango Health and Practice Fusion](https://soundcloud.com/kleinerperkins/digital-health-security)
 
 ###Data visualisation
 - [Diabetic Charts - A year's worth of his health data](http://www.popsci.com/diabetic-charts-years-worth-his-health-data)
