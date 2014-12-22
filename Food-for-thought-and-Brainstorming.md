@@ -1,0 +1,4 @@
+- (Good and Cheap recipe book)[https://www.kickstarter.com/projects/490865454/good-and-cheap]
+- (EatWell App)[https://www.kickstarter.com/projects/1313992172/eatwell-app-eating-healthy-made-easy] - Eating Healthy Made Easy
+- (Habit Monster)[http://habitmonster.com] - Build a better you, one habit at a time
+- (Mealmete)[http://mealmete.com] - Underplate scale to track food
