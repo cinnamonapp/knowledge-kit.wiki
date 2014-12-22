@@ -15,3 +15,4 @@ This document is an aggregate of both links/resources to better understand the i
 
 ## Links and 3rd party resources
 - [The difference between raising early-stage capital in the US vs. Europe: A founder’s perspective](http://tech.eu/features/3064/difference-raising-seed-capital-us-europe/)
+- [Mixpanel open-source pitch](https://mixpanel.com/blog/2014/12/18/open-sourcing-our-pitch-deck-that-helped-us-get-our-865m-valuation)
