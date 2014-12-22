@@ -7,4 +7,5 @@ __Table of contents__
 
 - [Users and feedbacks](./Users-and-feedbacks)
 - [Team meetings](./Team-meetings)
-- [Cool companies and Investors](./Money-and-investors)
+- [Money and Investors](./Money-and-investors)
+- [Food for thought and Brainstorming](./Food-for-thought-and-Brainstorming)
