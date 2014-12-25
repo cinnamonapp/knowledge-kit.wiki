@@ -106,6 +106,7 @@ http://www.diabetes.org/diabetes-basics/diagnosis/
 - [Our Year of No Sugar: One Family’s Grand Adventure](http://www.everydayhealth.com/columns/my-health-story/year-of-no-sugar-one-family-grand-adventure/)
 - [Light bulb goes on: He lost 100 pounds with plant-based diet](http://edition.cnn.com/2014/07/28/health/irpt-weight-loss-benji-kurtz)
 - [The Unusual Strategy That Made This Woman A Billionaire](http://www.inc.com/larry-kim/the-unusual-business-strategy-that-made-this-woman-a-multi-billionaire.html)
+- [What is pre-diabetes?](http://www.businessinsider.com/what-is-pre-diabetes-2014-6?IR=T)
 
 ###Apps related
 - [Diabete di tipo 1: una app per la conta dei carboidrati](http://www.ilpediatranews.it/2014/07/14/diabete-di-tipo-1-una-app-per-la-conta-dei-carboidrati/)
