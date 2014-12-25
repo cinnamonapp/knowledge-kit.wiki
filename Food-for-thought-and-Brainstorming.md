@@ -2,5 +2,5 @@
 - [EatWell App](https://www.kickstarter.com/projects/1313992172/eatwell-app-eating-healthy-made-easy) - Eating Healthy Made Easy
 - [Habit Monster](http://habitmonster.com) - Build a better you, one habit at a time
 - [Mealmete](http://mealmete.com) - Underplate scale to track food
-- [That Sugar Film](http://thatsugarfilm.com)
+- [That Sugar Film](http://thatsugarfilm.com) - with [recipes](http://thatsugarfilm.com/wp-content/themes/twentyfourteen/pdfs/thatsugarfilm_ebook.pdf)
 - [Gluten free chocolate cookies](http://chocolatecoveredkatie.com/2011/10/17/gluten-free-chocolate-lace-cookies)
