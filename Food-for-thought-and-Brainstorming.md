@@ -4,3 +4,4 @@
 - [Mealmete](http://mealmete.com) - Underplate scale to track food
 - [That Sugar Film](http://thatsugarfilm.com) - with [recipes](http://thatsugarfilm.com/wp-content/themes/twentyfourteen/pdfs/thatsugarfilm_ebook.pdf)
 - [Gluten free chocolate cookies](http://chocolatecoveredkatie.com/2011/10/17/gluten-free-chocolate-lace-cookies)
+- [Meal plan for Diabetics](http://diabetescope.com/wp-content/uploads/2015/01/meal-plan.png)
