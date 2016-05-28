@@ -5,3 +5,5 @@ This kit is the foundation of what we know and discover about problem, solution 
 Feel free to contribute. As of now we are still trying to figure out a good structure for these documents so - before contributing - let's talk.
 
 Start exploring this wiki by using the table of contents on the right =>
+
+<style>body{background-color:black !important;} </style>
